@@ -1,24 +1,26 @@
-body {
-    font-family: Arial, sans-serif;
-    font-size: 18px;
+a[href^="tel:"] {
+  color: green;
+  font-weight: bold;
 }
-
-.serre {
-    line-height: 2ex;
-    background-color: #fff3cd;
+a[href^="mailto:"]{
+  color:purple;
 }
-
-.aere {
-    line-height: 4ex;
-    background-color: #d4edda;
+a[href$=".pdf"]{
+  color:red;
 }
-
-.c20 {
-    width: 20ch;
-    border: 2px solid #0070c0;
+a[href*="urgence"]{
+  background-color:yellow;
 }
-
-.c40 {
-    width: 40ch;
-    border: 2px solid #e74c3c;
+[data-etat~="critique"]{
+    background-color:pink;
+}
+[data-etat="ferme"]{
+    background-color:gray;
+}
+[lang|="ar"]{
+  direction: rtl;
+  text-align: right;
+}
+input[type="number"]{
+  border:3px solid blue;
 }
