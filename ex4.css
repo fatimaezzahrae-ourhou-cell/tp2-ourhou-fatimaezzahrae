@@ -1,21 +1,12 @@
-html {
-    font-size: 10px;
+p[lang|="fr"] {
+  color: blue; 
+} 
+[href^="https"] {
+  color: green; 
 }
-
-div {
-    font-size: 20px;
+[src$=".jpg"] {
+  border: 3px solid red;
 }
-
-div p {
-    font-size: 1.2em;
-}
-
-div p span {
-    font-size: 1.5em;
-    color: #e74c3c;
-}
-
-div p.racine {
-    font-size: 2rem;
-    color: #006b6f;
+[title*="important"] {
+  background: yellow;
 }
