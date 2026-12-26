@@ -1,30 +1,9 @@
-div {
-    height: 30px;
-    margin-bottom: 8px;
-    background-color: #0070c0;
-    color: white;
+[title] {
+    color: blue;
 }
-
-.a {
-    width: 5cm;
+[type="text"] {
+    border: 3px solid black;
 }
-
-.b {
-    width: 2in;
-}
-
-.c {
-    width: 100px;
-}
-
-.d {
-    width: 72pt;
-}
-
-.e {
-    width: 6pc;
-}
-
-.f {
-    width: 30mm;
+[class~="important"] {
+    font-weight: bold;
 }
