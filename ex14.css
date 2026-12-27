@@ -1,0 +1,15 @@
+.box p {
+    color: #0000FF;
+}
+
+.container > ul > li {
+    background-color: #D3D3D3;
+}
+
+.box p + span {
+    color: #FF0000;
+}
+
+.fin ~ span {
+    color: #FFA500;
+}
